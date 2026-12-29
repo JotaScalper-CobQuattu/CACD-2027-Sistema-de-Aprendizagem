@@ -1,0 +1,333 @@
+{
+  "version": "1.2.1",
+  "counts": {
+    "passed": 28,
+    "failed": 0,
+    "not_run": 4,
+    "blocked": 0,
+    "not_applicable": 0
+  },
+  "checks": [
+    {
+      "id": "A-01",
+      "category": "estrutural",
+      "objective": "Documentos obrigatórios",
+      "expected": "nenhum ausente",
+      "observed": "[]",
+      "status": "passed",
+      "evidence": "filesystem",
+      "limitation": ""
+    },
+    {
+      "id": "A-02",
+      "category": "estrutural",
+      "objective": "Markdown não vazio",
+      "expected": "nenhum vazio",
+      "observed": "[]",
+      "status": "passed",
+      "evidence": "filesystem",
+      "limitation": ""
+    },
+    {
+      "id": "A-03",
+      "category": "estrutural",
+      "objective": "JSON válido",
+      "expected": "nenhum erro",
+      "observed": "[]",
+      "status": "passed",
+      "evidence": "parser JSON",
+      "limitation": ""
+    },
+    {
+      "id": "A-04",
+      "category": "estrutural",
+      "objective": "Links relativos",
+      "expected": "todos resolvidos",
+      "observed": "[]",
+      "status": "passed",
+      "evidence": "scanner de links",
+      "limitation": ""
+    },
+    {
+      "id": "A-05",
+      "category": "estrutural",
+      "objective": "Manifesto corresponde à árvore",
+      "expected": "listas iguais",
+      "observed": "manifest=61 actual=61",
+      "status": "passed",
+      "evidence": "PACOTE-MANIFESTO.json",
+      "limitation": ""
+    },
+    {
+      "id": "A-06",
+      "category": "estrutural",
+      "objective": "14 agentes presentes",
+      "expected": "14",
+      "observed": "14",
+      "status": "passed",
+      "evidence": "agentes/",
+      "limitation": ""
+    },
+    {
+      "id": "B-01",
+      "category": "inspeção documental",
+      "objective": "Presença e coerência de regra: conhecimento",
+      "expected": "presente",
+      "observed": "True",
+      "status": "passed",
+      "evidence": "documentos v1.2.1",
+      "limitation": ""
+    },
+    {
+      "id": "B-02",
+      "category": "inspeção documental",
+      "objective": "Presença e coerência de regra: método",
+      "expected": "presente",
+      "observed": "True",
+      "status": "passed",
+      "evidence": "documentos v1.2.1",
+      "limitation": ""
+    },
+    {
+      "id": "B-03",
+      "category": "inspeção documental",
+      "objective": "Presença e coerência de regra: execução",
+      "expected": "presente",
+      "observed": "True",
+      "status": "passed",
+      "evidence": "documentos v1.2.1",
+      "limitation": ""
+    },
+    {
+      "id": "B-04",
+      "category": "inspeção documental",
+      "objective": "Presença e coerência de regra: não concluída",
+      "expected": "presente",
+      "observed": "True",
+      "status": "passed",
+      "evidence": "documentos v1.2.1",
+      "limitation": ""
+    },
+    {
+      "id": "B-05",
+      "category": "inspeção documental",
+      "objective": "Presença e coerência de regra: concluída com ressalvas",
+      "expected": "presente",
+      "observed": "True",
+      "status": "passed",
+      "evidence": "documentos v1.2.1",
+      "limitation": ""
+    },
+    {
+      "id": "B-06",
+      "category": "inspeção documental",
+      "objective": "Presença e coerência de regra: ambiente c",
+      "expected": "presente",
+      "observed": "True",
+      "status": "passed",
+      "evidence": "documentos v1.2.1",
+      "limitation": ""
+    },
+    {
+      "id": "B-07",
+      "category": "inspeção documental",
+      "objective": "Presença e coerência de regra: histórico privado",
+      "expected": "presente",
+      "observed": "True",
+      "status": "passed",
+      "evidence": "documentos v1.2.1",
+      "limitation": ""
+    },
+    {
+      "id": "B-08",
+      "category": "inspeção documental",
+      "objective": "Presença e coerência de regra: not_run",
+      "expected": "presente",
+      "observed": "True",
+      "status": "passed",
+      "evidence": "documentos v1.2.1",
+      "limitation": ""
+    },
+    {
+      "id": "B-09",
+      "category": "inspeção documental",
+      "objective": "Presença e coerência de regra: simulação lógica",
+      "expected": "presente",
+      "observed": "True",
+      "status": "passed",
+      "evidence": "documentos v1.2.1",
+      "limitation": ""
+    },
+    {
+      "id": "B-10",
+      "category": "inspeção documental",
+      "objective": "Presença e coerência de regra: preparado para piloto",
+      "expected": "presente",
+      "observed": "True",
+      "status": "passed",
+      "evidence": "documentos v1.2.1",
+      "limitation": ""
+    },
+    {
+      "id": "B-20-01",
+      "category": "inspeção documental",
+      "objective": "Especialização operacional AG-01",
+      "expected": "procedimento verificável e saída mínima",
+      "observed": "True",
+      "status": "passed",
+      "evidence": "agentes/AG-01-planejamento-delimitacao.md",
+      "limitation": ""
+    },
+    {
+      "id": "B-20-02",
+      "category": "inspeção documental",
+      "objective": "Especialização operacional AG-02",
+      "expected": "procedimento verificável e saída mínima",
+      "observed": "True",
+      "status": "passed",
+      "evidence": "agentes/AG-02-arquitetura-conhecimento.md",
+      "limitation": ""
+    },
+    {
+      "id": "B-20-03",
+      "category": "inspeção documental",
+      "objective": "Especialização operacional AG-03",
+      "expected": "procedimento verificável e saída mínima",
+      "observed": "True",
+      "status": "passed",
+      "evidence": "agentes/AG-03-engenharia-didatica.md",
+      "limitation": ""
+    },
+    {
+      "id": "B-20-04",
+      "category": "inspeção documental",
+      "objective": "Especialização operacional AG-04",
+      "expected": "procedimento verificável e saída mínima",
+      "observed": "True",
+      "status": "passed",
+      "evidence": "agentes/AG-04-diagnostico-cognitivo.md",
+      "limitation": ""
+    },
+    {
+      "id": "B-20-08",
+      "category": "inspeção documental",
+      "objective": "Especialização operacional AG-08",
+      "expected": "procedimento verificável e saída mínima",
+      "observed": "True",
+      "status": "passed",
+      "evidence": "agentes/AG-08-fixacao-memorizacao.md",
+      "limitation": ""
+    },
+    {
+      "id": "B-20-09",
+      "category": "inspeção documental",
+      "objective": "Especialização operacional AG-09",
+      "expected": "procedimento verificável e saída mínima",
+      "observed": "True",
+      "status": "passed",
+      "evidence": "agentes/AG-09-aplicacao-conhecimento.md",
+      "limitation": ""
+    },
+    {
+      "id": "B-20-13",
+      "category": "inspeção documental",
+      "objective": "Especialização operacional AG-13",
+      "expected": "procedimento verificável e saída mínima",
+      "observed": "True",
+      "status": "passed",
+      "evidence": "agentes/AG-13-integracao-interdisciplinar.md",
+      "limitation": ""
+    },
+    {
+      "id": "B-20-14",
+      "category": "inspeção documental",
+      "objective": "Especialização operacional AG-14",
+      "expected": "procedimento verificável e saída mínima",
+      "observed": "True",
+      "status": "passed",
+      "evidence": "agentes/AG-14-avaliacao-dominio.md",
+      "limitation": ""
+    },
+    {
+      "id": "B-30",
+      "category": "inspeção documental",
+      "objective": "Taxonomia e contagem de testes",
+      "expected": "13 passed; 4 not_run; demais 0",
+      "observed": "{'passed': 13, 'failed': 0, 'not_run': 4, 'not_applicable': 0, 'blocked': 0}",
+      "status": "passed",
+      "evidence": "resultado-testes-1.2.1.json",
+      "limitation": ""
+    },
+    {
+      "id": "C-01",
+      "category": "simulação lógica",
+      "objective": "Retomar sessão interrompida",
+      "expected": "caminho permitido até Concluída",
+      "observed": "['Não iniciada', 'Disponível', 'Em execução', 'Interrompida', 'Em execução', 'Concluída com ressalvas', 'Aguardando informação', 'Disponível', 'Em execução', 'Concluída']",
+      "status": "passed",
+      "evidence": "orquestração; execução local da simulação",
+      "limitation": "cenário controlado"
+    },
+    {
+      "id": "C-02",
+      "category": "simulação lógica",
+      "objective": "Propagar percurso dos 14 agentes",
+      "expected": "14 agentes em sequência",
+      "observed": "['AG-01', 'AG-02', 'AG-03', 'AG-04', 'AG-05', 'AG-06', 'AG-07', 'AG-08', 'AG-09', 'AG-10', 'AG-11', 'AG-12', 'AG-13', 'AG-14']",
+      "status": "passed",
+      "evidence": "simulação integral",
+      "limitation": "cenário controlado"
+    },
+    {
+      "id": "D-01",
+      "category": "teste funcional",
+      "objective": "Salvar e recuperar registro em ambiente C",
+      "expected": "comparação original/recuperado",
+      "observed": "ambiente C não configurado",
+      "status": "not_run",
+      "evidence": "nenhuma operação real",
+      "limitation": "depende de configuração"
+    },
+    {
+      "id": "D-02",
+      "category": "teste funcional",
+      "objective": "Executar sessão real e transferência",
+      "expected": "log e registros reais",
+      "observed": "não executado",
+      "status": "not_run",
+      "evidence": "nenhuma operação real",
+      "limitation": "piloto não autorizado"
+    },
+    {
+      "id": "E-01",
+      "category": "teste empírico",
+      "objective": "Executar ciclo com estudante",
+      "expected": "dados de aprendizagem",
+      "observed": "não realizado",
+      "status": "not_run",
+      "evidence": "nenhuma evidência",
+      "limitation": "piloto futuro"
+    },
+    {
+      "id": "E-02",
+      "category": "teste empírico",
+      "objective": "Avaliação por modelo independente",
+      "expected": "resultado externo",
+      "observed": "não realizado",
+      "status": "not_run",
+      "evidence": "nenhuma evidência",
+      "limitation": "modelo independente não utilizado"
+    },
+    {
+      "id": "B-31",
+      "category": "inspeção documental",
+      "objective": "Preservar histórico v1.2.0",
+      "expected": "registro original presente",
+      "observed": "True",
+      "status": "passed",
+      "evidence": "diretório da versão 1.2.0",
+      "limitation": ""
+    }
+  ],
+  "note": "not_run não é contabilizado como aprovado; simulações lógicas não são persistência real."
+}
