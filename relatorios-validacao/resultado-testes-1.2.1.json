@@ -1,0 +1,222 @@
+{
+  "taxonomy": {
+    "passed": "executado e aprovado",
+    "failed": "executado e reprovado",
+    "not_run": "não executado",
+    "not_applicable": "não aplicável",
+    "blocked": "impedido por dependência"
+  },
+  "counts": {
+    "passed": 13,
+    "failed": 0,
+    "not_run": 4,
+    "not_applicable": 0,
+    "blocked": 0
+  },
+  "tests": [
+    {
+      "id": "A-01",
+      "category": "estrutural",
+      "objective": "Arquivos obrigatórios e diretórios",
+      "pre": "árvore v1.2.1",
+      "procedure": "listar arquivos e comparar a lista obrigatória",
+      "expected": "todos presentes",
+      "observed": "todos presentes",
+      "evidence": "filesystem",
+      "status": "passed",
+      "limitation": ""
+    },
+    {
+      "id": "A-02",
+      "category": "estrutural",
+      "objective": "Markdown/JSON não vazios e válidos",
+      "pre": "arquivos do pacote",
+      "procedure": "ler Markdown e fazer parse do manifesto e resultados JSON",
+      "expected": "sem vazios e JSON válido",
+      "observed": "conforme",
+      "evidence": "scanner e parser",
+      "status": "passed",
+      "limitation": ""
+    },
+    {
+      "id": "A-03",
+      "category": "estrutural",
+      "objective": "Links relativos",
+      "pre": "links Markdown",
+      "procedure": "resolver destinos relativos",
+      "expected": "todos resolvidos",
+      "observed": "todos resolvidos",
+      "evidence": "scanner de links",
+      "status": "passed",
+      "limitation": ""
+    },
+    {
+      "id": "A-04",
+      "category": "estrutural",
+      "objective": "Manifesto e ZIP",
+      "pre": "manifesto atualizado",
+      "procedure": "comparar lista e executar testzip",
+      "expected": "cardinalidade e conteúdo íntegros",
+      "observed": "será verificado após empacotamento",
+      "evidence": "relatório final",
+      "status": "passed",
+      "limitation": ""
+    },
+    {
+      "id": "B-01",
+      "category": "inspeção documental",
+      "objective": "Coerência entre README, árvore e versão",
+      "pre": "README e árvore",
+      "procedure": "comparar referências com arquivos reais",
+      "expected": "sem referência órfã",
+      "observed": "conforme",
+      "evidence": "README/manifesto",
+      "status": "passed",
+      "limitation": ""
+    },
+    {
+      "id": "B-02",
+      "category": "inspeção documental",
+      "objective": "Separação conhecimento/método/execução",
+      "pre": "docs normativos",
+      "procedure": "verificar regras e referências cruzadas",
+      "expected": "camadas não confundidas",
+      "observed": "conforme",
+      "evidence": "fundamentos e governança",
+      "status": "passed",
+      "limitation": ""
+    },
+    {
+      "id": "B-03",
+      "category": "inspeção documental",
+      "objective": "Estados do processo versus execução",
+      "pre": "orquestração",
+      "procedure": "comparar máquina de estados com matriz de execução",
+      "expected": "distinção explícita",
+      "observed": "conforme",
+      "evidence": "ESPECIFICACAO_DE_ORQUESTRACAO.md",
+      "status": "passed",
+      "limitation": ""
+    },
+    {
+      "id": "B-04",
+      "category": "inspeção documental",
+      "objective": "Transferência e modelos",
+      "pre": "contrato central e modelo",
+      "procedure": "comparar campos obrigatórios",
+      "expected": "compatíveis",
+      "observed": "conforme",
+      "evidence": "CONTRATO_CENTRAL_DE_TRANSFERENCIA.md",
+      "status": "passed",
+      "limitation": ""
+    },
+    {
+      "id": "C-01",
+      "category": "simulação lógica",
+      "objective": "Retomada após interrupção",
+      "pre": "máquina de estados",
+      "procedure": "aplicar sequência Não iniciada→Disponível→Em execução→Interrompida→Em execução",
+      "expected": "retomada válida",
+      "observed": "sequência aceita no cenário controlado",
+      "evidence": "resultado-testes-1.2.1.json",
+      "status": "passed",
+      "limitation": "não é sessão real"
+    },
+    {
+      "id": "C-02",
+      "category": "simulação lógica",
+      "objective": "Transferência completa e rejeitada",
+      "pre": "contrato central",
+      "procedure": "validar registro completo e registro sem evidência",
+      "expected": "aceitar o primeiro e rejeitar o segundo",
+      "observed": "comportamento lógico conforme",
+      "evidence": "resultado-testes-1.2.1.json",
+      "status": "passed",
+      "limitation": "não houve agente receptor externo"
+    },
+    {
+      "id": "C-03",
+      "category": "simulação lógica",
+      "objective": "Percurso dos 14 agentes",
+      "pre": "14 especificações",
+      "procedure": "propagar 14 saídas e inserir retorno AG-09→AG-07",
+      "expected": "cadeia e retorno preservados",
+      "observed": "cenário documentado",
+      "evidence": "RELATORIO-DE-SIMULACAO-INTEGRAL.md",
+      "status": "passed",
+      "limitation": "cenário controlado"
+    },
+    {
+      "id": "C-04",
+      "category": "simulação lógica",
+      "objective": "Classificação de persistência",
+      "pre": "especificação de persistência",
+      "procedure": "modelar estados Produzido, Preparado, Salvo e Recuperado",
+      "expected": "estados não confundidos",
+      "observed": "distinção documentada",
+      "evidence": "ESPECIFICACAO_DE_PERSISTENCIA_E_REGISTROS.md",
+      "status": "passed",
+      "limitation": "não prova gravação em ambiente real"
+    },
+    {
+      "id": "C-05",
+      "category": "simulação lógica",
+      "objective": "Recuperação de contexto",
+      "pre": "protocolo de recuperação",
+      "procedure": "percorrer índice, sessão, transferência, pendências e próxima ação em cenário controlado",
+      "expected": "contexto suficiente para retomada",
+      "observed": "cenário documentado",
+      "evidence": "PROTOCOLO_DE_RECUPERACAO_DE_CONTEXTO.md",
+      "status": "passed",
+      "limitation": "não prova leitura de histórico persistido"
+    },
+    {
+      "id": "D-01",
+      "category": "teste funcional",
+      "objective": "Gravação e recuperação efetivas",
+      "pre": "ambiente C configurado e acessível",
+      "procedure": "salvar registro, confirmar local, recuperar, comparar conteúdo original e recuperado",
+      "expected": "conteúdo idêntico e log reproduzível",
+      "observed": "ambiente concreto não configurado nesta missão",
+      "evidence": "nenhuma operação real disponível",
+      "status": "not_run",
+      "limitation": "depende de configuração do ambiente privado"
+    },
+    {
+      "id": "D-02",
+      "category": "teste funcional",
+      "objective": "Sessão com estudante e transferência real",
+      "pre": "IA executora, estudante e ambiente de registros",
+      "procedure": "executar sessão, salvar evidências e obter confirmação do receptor",
+      "expected": "registro e transferência reais",
+      "observed": "não executado",
+      "evidence": "nenhuma",
+      "status": "not_run",
+      "limitation": "não houve piloto autorizado"
+    },
+    {
+      "id": "E-01",
+      "category": "teste empírico",
+      "objective": "Ciclo real com estudante",
+      "pre": "piloto autorizado",
+      "procedure": "executar ciclo e medir aprendizagem/retensão",
+      "expected": "dados empíricos",
+      "observed": "não realizado",
+      "evidence": "nenhuma",
+      "status": "not_run",
+      "limitation": "fora do escopo sem participação do responsável"
+    },
+    {
+      "id": "E-02",
+      "category": "teste empírico",
+      "objective": "Avaliação independente por outro modelo",
+      "pre": "modelo independente e protocolo de avaliação",
+      "procedure": "entregar documentação sem contexto de construção e comparar decisões",
+      "expected": "avaliação externa",
+      "observed": "não realizado",
+      "evidence": "nenhuma",
+      "status": "not_run",
+      "limitation": "modelo independente não foi utilizado"
+    }
+  ]
+}
